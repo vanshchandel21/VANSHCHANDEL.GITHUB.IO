@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Vansh Chandel | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080e1c;
+    color: #e2e8f0;
+    line-height: 1.7;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: #101a30;
+    padding: 16px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 1px solid #263653;
+}
+
+.logo {
+    color: #38bdf8;
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 8px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #38bdf8;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(
+        135deg, #080e1c, #122c50, #080e1c
+    );
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 85px);
+    color: white;
+    margin: 10px 0;
+}
+
+.hero h2 {
+    color: #38bdf8;
+    font-size: clamp(20px, 3vw, 32px);
+}
+
+.hero p {
+    max-width: 700px;
+    font-size: 18px;
+    margin: 20px auto;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #38bdf8;
+    color: #07111f;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 8px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #7dd3fc;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 65px 8%;
+    scroll-margin-top: 110px;
+}
+
+section h2 {
+    font-size: 34px;
+    color: #38bdf8;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #263653;
+    padding-bottom: 10px;
+}
+
+.card {
+    background: #111c32;
+    border: 1px solid #263653;
+    padding: 25px;
+    border-radius: 14px;
+    margin: 15px 0;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #38bdf8;
+    box-shadow: 0 8px 25px #0005;
+}
+
+.card h3 {
+    color: #7dd3fc;
+    margin-bottom: 10px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.skill {
+    display: inline-block;
+    background: #183153;
+    color: #7dd3fc;
+    border: 1px solid #28537d;
+    padding: 9px 16px;
+    margin: 6px;
+    border-radius: 25px;
+}
+
+.tag {
+    color: #38bdf8;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+ul {
+    padding-left: 22px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #101a30;
+    color: #94a3b8;
+}
+
+@media (max-width: 600px) {
+    nav {
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 13px;
+        margin: 5px;
+    }
+
+    section {
+        padding: 40px 5%;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+
+<nav>
+    <div class="logo">VC.</div>
+
+    <div>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#research">Research</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+    </div>
+</nav>
+
+<!-- Home -->
+
+<div class="hero" id="home">
+
+    <p>Welcome to my portfolio</p>
+
+    <h1>Vansh Chandel</h1>
+
+    <h2 id="typing"></h2>
+
+    <p>
+        B.Tech Computer Science and Engineering (2026)
+        | UGC NET Qualified
+    </p>
+
+    <p>
+        Passionate about Artificial Intelligence,
+        Machine Learning, Deep Learning,
+        Natural Language Processing and Research.
+    </p>
+
+    <div>
+        <a class="btn" href="#projects">
+            Explore Projects
+        </a>
+
+        <a class="btn" href="resume4.pdf"
+           target="_blank">
+            Download Resume
+        </a>
+
+        <a class="btn" href="#contact">
+            Contact Me
+        </a>
+    </div>
+
+</div>
+
+<!-- About -->
+
+<section id="about">
+
+    <h2>About Me</h2>
+
+    <div class="card">
+        <p>
+            I am a Computer Science and Engineering
+            graduate with a strong interest in
+            Artificial Intelligence, Deep Learning and Machine Learning
+            research. I have gained research experience
+            at Jawaharlal Nehru University (JNU) and
+            NIT Kurukshetra, working on healthcare
+            prediction problems using machine
+            learning techniques.
+        </p>
+
+        <p>
+            My research interests include predictive
+            modelling, explainable AI, feature
+            selection, deep learning and NLP.
+            I aspire to contribute to meaningful
+            research and innovative AI solutions.
+        </p>
+    </div>
+
+    <h3>Education</h3>
+
+    <div class="card">
+        <h3>B.Tech in Computer Science</h3>
+
+        <p>Shri Balwant Institute of Technology</p>
+
+        <p>
+            Guru Gobind Singh Indraprastha University
+        </p>
+
+        <p>Graduated: 2026</p>
+    </div>
+
+</section>
+
+<!-- Skills -->
+
+<section id="skills">
+
+    <h2>Technical Skills</h2>
+
+    <div class="card">
+
+        <span class="skill">Python</span>
+        <span class="skill">Machine Learning</span>
+        <span class="skill">Deep Learning</span>
+        <span class="skill">Artificial Intelligence</span>
+        <span class="skill">NLP</span>
+        <span class="skill">Computer Vision</span>
+        <span class="skill">Data Science</span>
+        <span class="skill">SHAP</span>
+        <span class="skill">PCA</span>
+        <span class="skill">Feature Selection</span>
+        <span class="skill">Scikit-learn</span>
+        <span class="skill">Pandas</span>
+        <span class="skill">NumPy</span>
+        <span class="skill">GitHub</span>
+
+    </div>
+
+</section>
+
+<!-- Research Experience -->
+
+<section id="research">
+
+    <h2>Research Experience</h2>
+
+    <div class="card">
+
+        <h3>Jawaharlal Nehru University</h3>
+
+        <p class="tag">
+            Machine Learning Research
+        </p>
+
+        <p>
+            Sepsis Prediction using Machine Learning
+            models on the eICU Collaborative Research
+            Database.
+        </p>
+
+        <ul>
+            <li>Clinical data preprocessing</li>
+            <li>Statistical feature analysis</li>
+            <li>Feature selection and optimization</li>
+            <li>Machine learning model evaluation</li>
+            <li>Explainable AI using SHAP</li>
+        </ul>
+
+    </div>
+
+    <div class="card">
+
+        <h3>NIT Kurukshetra</h3>
+
+        <p class="tag">
+            AI and ML Research
+        </p>
+
+        <p>
+            PCA-based Lung Cancer Detection
+            using Machine Learning.
+        </p>
+
+        <ul>
+            <li>Data preprocessing and analysis</li>
+            <li>Principal Component Analysis</li>
+            <li>Genetic Algorithm optimization</li>
+            <li>Comparative analysis of ML models</li>
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- Projects -->
+
+<section id="projects">
+
+    <h2>Research Projects</h2>
+
+    <div class="grid">
+
+        <div class="card">
+
+            <h3>Sepsis Prediction</h3>
+
+            <p>
+                Machine learning-based sepsis
+                prediction using clinical data
+                from the eICU database.
+            </p>
+
+            <p>
+                Applied statistical analysis,
+                feature selection, multiple ML
+                classifiers and explainable AI.
+            </p>
+
+            <p class="tag">
+                Python | ML | SHAP | Healthcare
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Lung Cancer Detection</h3>
+
+            <p>
+                PCA-based lung cancer detection
+                using machine learning models
+                and genetic algorithm-based
+                feature optimization.
+            </p>
+
+            <p class="tag">
+                Python | PCA | ML | GA
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Transformer Implementation</h3>
+
+            <p>
+                Studied and implemented transformer
+                architecture as part of an LLM course.
+            </p>
+
+            <p class="tag">
+                NLP | LLM | Deep Learning
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Publications -->
+
+<section id="publications">
+
+    <h2>Publications</h2>
+
+    <div class="card">
+
+        <h3>Data Driven Sepsis Prediction In Intensive care: A Lasso Enhanced Machine Learning Framework</h3>
+      
+        <h4>DOI :<a herf ="https://ieeexplore.ieee.org/document/11822918">
+        <p>
+            Research paper submitted to a IEEE conference NETCRYPT-2026 held at JNU Delhi.
+        </p>
+
+        <p class="tag">
+            Status: Published in IEEE Explore
+        </p>
+
+    </div>
+
+</section>
+
+<!-- Achievements -->
+
+<section id="achievements">
+
+    <h2>Achievements & Certifications</h2>
+
+    <div class="card">
+
+        <ul>
+
+            <li>
+                UGC NET Qualified – June 2026
+            </li>
+
+            <li>
+                First Position – Codemathon,
+                NIT Kurukshetra
+            </li>
+
+            <li>
+                First Runner-up – Premeteo'26,
+                IIT Jodhpur
+            </li>
+
+            <li>
+                NPTEL Certification in Machine Learning
+            </li>
+
+            <li>
+                Large Language Models Course
+            </li>
+
+        </ul>
+
+    </div>
+
+</section>
+
+<!-- Contact -->
+
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <div class="card">
+
+        <p>
+            I am open to research opportunities,
+            collaborations and AI/ML positions.
+        </p>
+
+        <p>Email: chandelvansh9@gmail.com</p>
+
+        <a class="btn"
+           href="mailto:YOUR_EMAIL">
+            Email Me
+        </a>
+
+        <a class="btn"
+           href="https://github.com/vanshchandel21"
+           target="_blank">
+            GitHub
+        </a>
+
+        <a class="btn"
+           href="https://www.linkedin.com/in/vansh-chandel-3a12932a7"
+           target="_blank">
+            LinkedIn
+        </a>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>
+        © 2026 Vansh Chandel.
+        All Rights Reserved.
+    </p>
+</footer>
+
+<!-- Typing Animation -->
+
+<script>
+const words = [
+    "AI & ML Research Enthusiast",
+    "UGC NET Qualified",
+    "Machine Learning Developer",
+    "Research Aspirant"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let deleting = false;
+
+function typeEffect() {
+    const current = words[wordIndex];
+
+    document.getElementById("typing").textContent =
+        current.substring(0, charIndex);
+
+    if (!deleting) {
+        charIndex++;
+
+        if (charIndex > current.length) {
+            deleting = true;
+            setTimeout(typeEffect, 1500);
+            return;
+        }
+    } else {
+        charIndex--;
+
+        if (charIndex < 0) {
+            deleting = false;
+            wordIndex = (wordIndex + 1) % words.length;
+            charIndex = 0;
+        }
+    }
+
+    setTimeout(typeEffect, deleting ? 40 : 75);
+}
+
+typeEffect();
+</script>
+
+</body>
+</html>
